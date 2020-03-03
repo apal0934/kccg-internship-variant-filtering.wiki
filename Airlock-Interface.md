@@ -26,7 +26,7 @@ This is a simple SPA written in React using [Antd ](https://ant.design) for the 
 I also didn't make many of my own components so most of it is a mess :(
 
 ## Installation
-`airlock-interface` uses NPM as its package manager, and this is obtainable through installing [Node.JS](https://nodejs.org/en/). Once NPM has been installed, navigate to the `airlock-interface` subdirectory and run:
+`airlock-interface` uses npm as its package manager, and this is obtainable through installing [Node.JS](https://nodejs.org/en/). Once npm has been installed, navigate to the `airlock-interface` subdirectory and run:
 
 `npm install`
 
