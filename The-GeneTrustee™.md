@@ -40,6 +40,11 @@ Takes in a userID, returns the Mapping instance associated with it (and thus the
 Takes in a list of userIDs and returns a list of Mapping instances
 
 ## Installation
+Due to its platform agnostic dependencies, this will run on Windows/MacOS/Linux and all three have been tested.
+### MongoDB
+Since this uses MongoDB for its databasing, please refer to the MongoDB [documentation](https://docs.mongodb.com/manual/installation/) to install it for your particular system.
+
+### GeneTrustee
 The project virtual environment is managed with [pipenv](https://pipenv-fork.readthedocs.io/en/latest/). Any sufficiently modern (3.5+) version of Python should work, but it will complain if you are not using Python 3.7.
 
 Once you have installed pipenv, navigate to the root of the repo and run:
