@@ -16,7 +16,9 @@ Patient details are submitted, which makes a request to the [Dynamic Consent app
 The clinician is then asked to confirm the details are correct, and then directed to the query page. Once the query details have been made, it then sends the request to the `airlock-backend` which executes the necessary calls to Vectis, VEP, etc and returns a list of filtered and annotated variants.
 
 ## Researcher
-The details of the researcher and their intent are submitted, which assigns DUO codes to their request. They then input their query, and this is sent to the `airlock-backend`. The intent is sent to the Dynamic Consent app, and all patients whose consents align with the researcher's intents are then submitted to the GeneTrustee which return s their sample IDs. After that, exactly the same as the clinician except the variants are returned as aggregated statistics on type, pathogenicity, etc.
+The details of the researcher and their intent are submitted, which assigns DUO codes to their request. They then input their query, and this is sent to the `airlock-backend`. The intent is sent to the Dynamic Consent app, and all patients whose consents align with the researcher's intents are then submitted to the GeneTrustee which returns their sample IDs. 
+
+After that, exactly the same as the clinician except the variants are returned as aggregated statistics on type, pathogenicity, etc.
 
 # Technical details
 This is a simple SPA written in React using [Antd ](https://ant.design) for the styling and most components.
