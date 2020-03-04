@@ -38,6 +38,17 @@ Simply run:
 
 in the `airlock-backend` folder.
 
+### Environment Variables
+Create a `.env` file in the `airlock-backend` folder and populate with the following:
+
+```
+DYNAMIC_CONSENT_IP=[IP:PORT]
+GENE_TRUSTEE_IP=[IP:PORT]
+VEP_PATH=[PATH]
+CADD_SNV_PATH=[PATH]
+CADD_INDEL_PATH=[PATH]
+```
+
 ## Usage
 Simply run:
 
