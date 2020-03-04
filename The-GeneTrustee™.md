@@ -64,7 +64,4 @@ depending on if you wish to just run the prototype, or wish to develop it furthe
 ## Usage
 This is simply a database with an API layer and comes with a `uvicorn` server, so all that needs to be done is:
 1. Make sure your instance of MongoDB is running, and
-2. Run `uvicorn gene_trustee.main:app --port 7000` from the root of the repo.
-
-### Changing port
-It should run on port 7000 as the rest of the code assumes that usage, however it can be changed easily simply by searching for 7000 and changing them.
+2. Run `uvicorn gene_trustee.main:app --port [PORT]` from the root of the repo.
