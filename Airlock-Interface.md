@@ -32,6 +32,13 @@ I also didn't make many of my own components so most of it is a mess :(
 
 and this will install all dependancies needed to /node_modules.
 
+### Environment Variables
+Create a `.env` file and populate it with the following:
+
+```
+REACT_APP_BACKEND_IP=[IP:PORT]
+```
+
 ## Usage
 In the `airlock-interface` subdirectory, simply run:
 
