@@ -65,3 +65,14 @@ depending on if you wish to just run the prototype, or wish to develop it furthe
 This is simply a database with an API layer and comes with a `uvicorn` server, so all that needs to be done is:
 1. Make sure your instance of MongoDB is running, and
 2. Run `uvicorn gene_trustee.main:app --port [PORT]` from the root of the repo.
+3. Navigate to localhost:[PORT] and add a mapping between a patient ID and a user ID like so:
+
+```gql
+mutation {
+	createMapping(userId: [USER_ID], genomeId: "[GENOME_ID]") {
+    mapping {
+      userId
+    }
+  }
+}
+```
