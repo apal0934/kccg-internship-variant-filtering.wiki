@@ -21,4 +21,4 @@ Researchers who wish to make a Data Access Request (DAR) may not have prior awar
 
 Hence, prior to making a DAR, a researcher can access the Airlock and make a query for data that would be relevant to their research. They can specify genes/regions and filtering options, and the Airlock will execute these queries.
 
-Researchers at this point are not authorised to access the genomic data, and thus it returns to them aggregated statistics of the variants present in their query, so they may make a more informed decision as to go ahead with the DAR.
+Researchers at this point are not authorised to access the genomic data, and thus it returns to them aggregated statistics of the variants present in their query, so they may make a more informed decision as to go ahead with the DAR, but not leak any sensitive information.
