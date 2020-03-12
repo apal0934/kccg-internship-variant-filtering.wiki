@@ -5,6 +5,7 @@
 [General Info](https://github.com/apal0934/airlock/wiki/Airlock-Backend)
 ##### Routes
 [clinician.js](https://github.com/apal0934/airlock/wiki/clinician.js)
+[researcher.js](https://github.com/apal0934/airlock/wiki/researcher.js)
 ***
 #### Airlock Interface
 [General Info](https://github.com/apal0934/airlock/wiki/Airlock-Interface)
