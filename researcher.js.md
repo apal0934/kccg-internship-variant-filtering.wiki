@@ -11,7 +11,7 @@ researcher.js is just an aggregation of the following functions:
     "consentData": {
         "consentOrg": "integer ID of the organisation type",
         "consentPurpose": ["str", "array", "of", "DUO codes"],
-        "consentHpos": ["str", "array", "of", "HPO codes", "for DS-XX", "(optional)]
+        "consentHpos": ["str", "array", "of", "HPO codes", "for DS-XX", "(optional)"]
     },
     "gene2variantData": {
         "samples": ["str", "array", "of", "sample IDs", "to", "query"],
