@@ -1,1 +1,11 @@
-### Airlock Backend
+#### The GeneTrustee
+[General Info](https://github.com/apal0934/airlock/wiki/The-GeneTrustee™)
+***
+#### Airlock Backend
+[General Info](https://github.com/apal0934/airlock/wiki/Airlock-Backend)
+***
+#### Airlock Interface
+[General Info](https://github.com/apal0934/airlock/wiki/Airlock-Interface)
+***
+#### Use Cases
+[Here](https://github.com/apal0934/airlock/wiki/Use-Cases)
