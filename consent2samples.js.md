@@ -7,6 +7,7 @@ When a researcher is wanting to make their query, they know not the samples befo
 Example:
 
 User A consents to: NFP for GRU
+
 User B consents to: NFP & Commercial for HMB
 
 If a NFP requests for GRU, it will match them to User A and User B. If a commercial company requests for GRU, it will only match them to User B.
