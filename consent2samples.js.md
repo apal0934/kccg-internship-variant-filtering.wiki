@@ -1,4 +1,3 @@
-# consent2samples.js
 ## Overview
 In the Dynamic Consent app, a user toggles on and off their consent to a variety of options, and this is stored in the Dynamic Consent database.
 
