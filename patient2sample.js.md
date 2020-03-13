@@ -1,4 +1,3 @@
-# patient2sample.js
 ## Overview
 patient2sample takes in a patient's first name, last name, and date of birth, and returns their sample ID from the GeneTrustee
 
