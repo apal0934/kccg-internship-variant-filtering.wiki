@@ -1,4 +1,3 @@
-# researcher.js
 ## Overview
 researcher.js is just an aggregation of the following functions:
 * consent2samples
