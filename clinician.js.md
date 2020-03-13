@@ -1,4 +1,3 @@
-# clinician.js
 ## Overview
 clinician.js is just an aggregation of other functions:
 * gene2variant
