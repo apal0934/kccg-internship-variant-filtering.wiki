@@ -9,6 +9,8 @@
 [researcher.js](https://github.com/apal0934/airlock/wiki/researcher.js)
 
 [consent2samples.js](https://github.com/apal0934/airlock/wiki/consent2samples.js)
+
+[patient2samples.js](https://github.com/apal0934/airlock/wiki/patient2sample.js)
 ***
 #### Airlock Interface
 [General Info](https://github.com/apal0934/airlock/wiki/Airlock-Interface)
